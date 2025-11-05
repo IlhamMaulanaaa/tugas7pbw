@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My daily journal</title>
+  <link rel="icon" href="img/logo.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <style>
+    [data-bs-theme="dark"] {
+      --bs-danger-bg-subtle: #2b2b2b;
+      --bs-body-bg: #121212;
+    }
+
+    #article .card-img-top {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    #gallery .carousel-item img {
+      width: 100%;
+      height: 700px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    #tombol-dark,
+    #tombol-light {
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Nav begin -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Daily Journal </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-dark">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#article">Article</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">Gallery</a>
+          </li>
+        </ul>
+        <i class="bi bi-moon-stars-fill h2 p-4" id="tombol-dark"></i>
+        <i class="bi bi-brightness-high-fill h2 p-4" id="tombol-light"></i>
+      </div>
+    </div>
+  </nav>
+  <!-- nag end -->
+
+  <!-- Hero begin -->
+  <section id="hero" class="text-center p-5 bg-danger-subtle text-sm-start">
+    <div class="container">
+      <div class="d-sm-flex justify-content-between flex-sm-row-reverse align-items-center">
+        <img src="https://i.pinimg.com/736x/28/b1/c9/28b1c9f714af855397c2aa52df3d8e5d.jpg" alt="img.fuild"
+          width="300" />
+        <div>
+          <h1 class="fw-bold  display-4" style="font-size: 64px;">
+            Create Memories, Save Memories, Everyday
+          </h1>
+          <h4 class="lead display-6">
+            Mencatat semua kegiatan sehari-hari yang ada tanpa terkecuali
+          </h4>
+          <span id="tanggal"></span>
+          <span id="jam"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero End -->
+
+  <!-- Article begin -->
+  <section id="article" class="text-center p-5">
+    <div class="container">
+      <h1 class="fw-bold display-4 pb-3">Article</h1>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/736x/50/96/4d/50964dd2dde0828247aaf26f697f93aa.jpg" class="card-img-top"
+              alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Kucing</h5>
+              <p class="card-text">
+                This is a wider card with supporting text below as a natural
+                lead-in to additional content. This content is a little bit
+                longer.
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/736x/a7/ca/36/a7ca369a79ff17fb0ae1c13e72a7a8b4.jpg" class="card-img-top"
+              alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Boneka</h5>
+              <p class="card-text">
+                This card has supporting text below as a natural lead-in to
+                additional content.
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/1200x/d3/94/39/d394393f5be0e8b4a2a02b30df7a07c5.jpg" class="card-img-top"
+              alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Ayam</h5>
+              <p class="card-text">
+                This is a wider card with supporting text below as a natural
+                lead-in to additional content. This card has even longer
+                content than the first to show that equal height action.
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/736x/10/1a/24/101a2403b2d3311e3a35e1e67d958953.jpg" class="card-img-top"
+              alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Burung Hantu</h5>
+              <p class="card-text">
+                This is a wider card with supporting text below as a natural
+                lead-in to additional content. This card has even longer
+                content than the first to show that equal height action.
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/736x/29/21/5f/29215f1855b9fe4373ccc76ba8b4a77e.jpg" class="card-img-top"
+              alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Pinguin</h5>
+              <p class="card-text">
+                This is a wider card with supporting text below as a natural
+                lead-in to additional content. This card has even longer
+                content than the first to show that equal height action.
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Article end -->
+
+  <!-- Gallery begin -->
+  <!-- revisi harusnya caraousel -->
+  <section id="gallery" class="text-center p-2 bg-danger-subtle">
+    <div class="container">
+      <h1 class="fw-bold display-4 pb-2">Gallery</h1>
+
+      <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://i.pinimg.com/736x/29/21/5f/29215f1855b9fe4373ccc76ba8b4a77e.jpg" class="d-block w-100"
+              alt="Random Nature Image" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/10/1a/24/101a2403b2d3311e3a35e1e67d958953.jpg" class="d-block w-100"
+              alt="Random City Image" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/1200x/d3/94/39/d394393f5be0e8b4a2a02b30df7a07c5.jpg" class="d-block w-100"
+              alt="Random Tech Image" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/a7/ca/36/a7ca369a79ff17fb0ae1c13e72a7a8b4.jpg" class="d-block w-100"
+              alt="Random Education Image" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/50/96/4d/50964dd2dde0828247aaf26f697f93aa.jpg" class="d-block w-100"
+              alt="Random Animal Image" />
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galery end -->
+
+  <!-- Fotter Begin -->
+  <footer class="text-center p-5">
+    <div>
+      <a href="https://www.instagram.com/ilhammaulana22_/" class="text-body text-decoration-none" target="_blank"
+        rel="noopener noreferrer">
+        <i class="bi bi-instagram h2 p-2"></i>
+      </a>
+      <a href="#" class="text-body text-decoration-none">
+        <i class="bi bi-twitter-x h2 p-2"></i>
+      </a>
+      <a href="https://wa.me/6282328753061" class="text-body text-decoration-none" target="_blank"
+        rel="noopener noreferrer">
+        <i class="bi bi-whatsapp h2 p-2"></i>
+      </a>
+    </div>
+    <div>Muhammad Ilham Maulana &copy 2025</div>
+  </footer>
+  <!-- Fotter end -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script type="text/javascript">
+    window.setTimeout("tampilWaktu()", 1000);
+
+    function tampilWaktu() {
+      var waktu = new Date();
+      var bulan = waktu.getMonth() + 1;
+
+      // Baris ini akan memanggil fungsi ini lagi 1 detik kemudian
+      setTimeout("tampilWaktu()", 1000);
+
+      document.getElementById("tanggal").innerHTML =
+        waktu.getDate() + "/" + bulan + "/" + waktu.getFullYear();
+      document.getElementById("jam").innerHTML =
+        waktu.getHours() +
+        ":" +
+        waktu.getMinutes() +
+        ":" +
+        waktu.getSeconds();
+    }
+  </script>
+  <script type="text/javascript">
+    // 1. Ambil elemen-elemen yang kita perlukan
+    const htmlElement = document.documentElement; // Ini adalah tag <html>
+    const darkButton = document.getElementById("tombol-dark"); // Ikon bulan
+    const lightButton = document.getElementById("tombol-light"); // Ikon matahari
+
+    // 2. Tambahkan event listener "click" ke ikon bulan
+    darkButton.addEventListener("click", function () {
+      htmlElement.setAttribute("data-bs-theme", "dark");
+    });
+
+    // 3. Tambahkan event listener "click" ke ikon matahari
+    lightButton.addEventListener("click", function () {
+      // Saat diklik, ubah tema di <html> menjadi "light"
+      htmlElement.setAttribute("data-bs-theme", "light");
+    });
+  </script>
+</body>
+
+</html>
